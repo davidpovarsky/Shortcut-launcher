@@ -1,0 +1,120 @@
+Shortcut-launcher @ e9a605a9370d8414dda226e5742108b4bb009221
+.github/
+  workflows/
+    ci.yml
+    live-activity-bridge.yml
+    package-ipa.yml
+Assets.xcassets/
+  AppIcon.appiconset/
+    Contents.json
+    icon-1024.png
+    icon-120.png
+    icon-152.png
+    icon-167.png
+    icon-180.png
+    icon-20.png
+    icon-29.png
+    icon-40.png
+    icon-58.png
+    icon-60.png
+    icon-76.png
+    icon-80.png
+    icon-87.png
+  Contents.json
+Config/
+  App-Info.plist
+  DavLauncher.entitlements
+  DavLauncherWidgets.entitlements
+  ExportOptions.example.plist
+  Widgets-Info.plist
+docs/
+  ARCHITECTURE.md
+  GITHUB_ACTIONS.md
+  SHORTCUTS_SETUP.md
+  VALIDATION.md
+Resources/
+  Localization/
+    en.lproj/
+      InfoPlist.strings
+      Localizable.strings
+    he.lproj/
+      InfoPlist.strings
+      Localizable.strings
+scripts/
+  __pycache__/
+    select_simulator.cpython-312.pyc
+  _common.sh
+  bootstrap.sh
+  build_simulator.sh
+  build_unsigned_ipa.sh
+  collect_diagnostics.sh
+  print_diagnostics.sh
+  run_simulator.sh
+  select_simulator.py
+  test.sh
+  validate-project-board.sh
+  validate_static.sh
+  verify_bundle_ids.sh
+Sources/
+  App/
+    Models/
+      AppLanguage.swift
+      LauncherLibraryModel.swift
+    Views/
+      Components/
+        LauncherRowView.swift
+      ContentView.swift
+      ControlsView.swift
+      LauncherDetailView.swift
+      LauncherEditorView.swift
+      NotificationsView.swift
+      SettingsView.swift
+      WidgetsView.swift
+    AppDelegate.swift
+    AppShortcuts.swift
+    DavLauncherApp.swift
+  Shared/
+    Configuration/
+      AppEnvironment.swift
+    Intents/
+      ActivateLauncherIntent.swift
+      GetLauncherStateIntent.swift
+      LauncherControlConfigurationIntent.swift
+      LauncherEntity.swift
+      LauncherState+AppIntents.swift
+      ResetLauncherIntent.swift
+      SendLauncherNotificationIntent.swift
+      SetLauncherStateIntent.swift
+      ToggleLauncherIntent.swift
+    Models/
+      LauncherAppearance.swift
+      LauncherNotification.swift
+      LauncherProfile.swift
+      LauncherState.swift
+      LauncherTint.swift
+      LauncherWidgetStyle.swift
+    Presentation/
+      LauncherTint+SwiftUI.swift
+    Services/
+      LauncherCoordinator.swift
+      LauncherError.swift
+      LauncherReloadService.swift
+      NotificationService.swift
+    Storage/
+      SharedLauncherStore.swift
+  Widgets/
+    Controls/
+      LauncherControl.swift
+    Widgets/
+      DirectLauncherWidget.swift
+    DavLauncherWidgetsBundle.swift
+Tests/
+  DavLauncherTests/
+    LauncherProfileTests.swift
+.gitignore
+AGENTS.md
+Makefile
+MANIFEST-SHA256.txt
+project.yml
+PROJECT_BOARD.md
+README.md

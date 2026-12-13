@@ -193,3 +193,6 @@ For a signed build, create/enable that App Group in your Apple Developer account
 ## Beta API note
 
 `RunSystemShortcutIntent` and `SystemShortcut` are documented as beta APIs in the iOS/iPadOS 27 SDK. If Apple changes a signature in a later Xcode 27 beta, the CI logs intentionally preserve the full compiler diagnostic so the affected file is easy to update.
+
+
+[מפת הקוד · Project code atlas](CODE_ATLAS.md)
